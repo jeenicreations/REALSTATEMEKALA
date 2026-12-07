@@ -1,6 +1,8 @@
+# REALSTATEMEKALA
+
 # HIGH-RISE-PREVESTION-REALSTATE
 
-Premium Luxury Real Estate Website — **Project 01: High Rise Presentation** (Kukatpally – Hi-Tech City · Near IDL Lake · Hyderabad).
+Premium Luxury Real Estate Website — **Project 01: High Rise Presentation** (Kukatpally – Hi-Tech City · Near IDL Lake · Hyderabad), presented by **MEKALA VAMSI**.
 
 ## Tech Stack
 - Next.js (App Router) + React + TypeScript
